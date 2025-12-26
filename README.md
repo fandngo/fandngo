@@ -19,7 +19,7 @@
   </a>
 </p>
 
-### I'm a Solidity | Smart Contract developer
+### I'm a Raifan | Smart Contract developer
 
 ---
 
@@ -62,8 +62,6 @@
 </p>
 
 ---
-
-![fandngo's Stats](https://github-readme-stats.vercel.app/api?username=fandngo&theme=dark&show_icons=true&hide_border=false&count_private=true)
  
 
 
